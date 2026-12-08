@@ -1,0 +1,4 @@
+corpus/temporal-docs/
+__pycache__/
+.venv/
+*.pyc
