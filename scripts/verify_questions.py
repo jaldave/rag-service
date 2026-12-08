@@ -16,16 +16,16 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-CORPUS = ROOT / "corpus" / "temporal-docs"
+CORPUS = ROOT / "corpus" / "wikivoyage"
 QUESTIONS = ROOT / "benchmark" / "questions.jsonl"
 
 # Terms that would make an "unanswerable" question answerable if the corpus mentioned them.
 UNANSWERABLE_TERMS = {
-    "u01": ["Airflow"],
-    "u02": ["RabbitMQ"],
-    "u03": ["founded", "co-founder"],
-    "u04": ["MongoDB"],
-    "u05": ["Raspberry"],
+    "u01": ["Louvre"],
+    "u02": ["Shinkansen"],
+    "u03": ["Machu Picchu"],
+    "u04": ["Ulaanbaatar"],
+    "u05": ["Bitcoin"],
 }
 
 
